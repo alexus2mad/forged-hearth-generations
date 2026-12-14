@@ -1,0 +1,1 @@
+import{p as e}from"./index-BSRC6vay.js";import{t}from"./story-page-CN_XAhd-.js";var n=e(),r=()=>(0,n.jsx)(t,{story:`gates`});export{r as component};
